@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Physical Program Details | World Academy</title>
+    
+    <!-- Google Fonts: Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="container position-relative">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="#">Home</a></li>
+                    <li class="breadcrumb-item"><a href="#">Programs</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Physical Programs</li>
+                </ol>
+            </nav>
+            
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <div class="badge-location mb-3">
+                        <span class="badge rounded-pill bg-brand"><i class="fas fa-map-marker-alt me-2"></i>London, United Kingdom</span>
+                        <span class="badge rounded-pill bg-glass"><i class="fas fa-building me-2"></i>The Ritz-Carlton Venue</span>
+                    </div>
+                    <h1 class="display-4 fw-bold mb-4">Strategic Leadership & Management <span class="text-brand">Excellence</span></h1>
+                    <div class="hero-meta d-flex flex-wrap gap-4">
+                        <div class="meta-item">
+                            <i class="far fa-calendar-alt text-brand fs-4 mb-2 d-xl-block"></i>
+                            <div>
+                                <small class="text-uppercase opacity-75 d-block">Program Date</small>
+                                <span class="fw-semibold">May 15 - May 20, 2026</span>
+                            </div>
+                        </div>
+                        <div class="meta-item">
+                            <i class="far fa-clock text-brand fs-4 mb-2 d-xl-block"></i>
+                            <div>
+                                <small class="text-uppercase opacity-75 d-block">Duration</small>
+                                <span class="fw-semibold">5 Intensive Days</span>
+                            </div>
+                        </div>
+                        <div class="meta-item">
+                            <i class="fas fa-users text-brand fs-4 mb-2 d-xl-block"></i>
+                            <div>
+                                <small class="text-uppercase opacity-75 d-block">Capacity</small>
+                                <span class="fw-semibold">Limited to 25 Seats</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main class="container py-5">
+        <div class="row g-5">
+            <!-- Left Content Area -->
+            <div class="col-lg-8">
+                
+                <!-- Tabbed Content Section -->
+                <div class="details-tabs-container mb-5">
+                    <ul class="nav nav-pills custom-tabs mb-4" id="programTabs" role="tablist">
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link active" id="overview-tab" data-bs-toggle="tab" data-bs-target="#overview" type="button" role="tab">Overview</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="modules-tab" data-bs-toggle="tab" data-bs-target="#modules" type="button" role="tab">Modules</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="flow-tab" data-bs-toggle="tab" data-bs-target="#flow" type="button" role="tab">Program Flow</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="faq-tab" data-bs-toggle="tab" data-bs-target="#faq" type="button" role="tab">FAQ</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="post-tab" data-bs-toggle="tab" data-bs-target="#post" type="button" role="tab">Post Completion</button>
+                        </li>
+                    </ul>
+                    
+                    <div class="tab-content glass-card p-4 p-md-5" id="programTabsContent">
+                        <!-- Overview -->
+                        <div class="tab-pane fade show active" id="overview" role="tabpanel">
+                            <h3 class="mb-4">Program Overview</h3>
+                            <p class="lead">Unlock your potential with our flagship Strategic Leadership program. Designed for senior executives and emerging leaders, this face-to-face intensive program combines academic rigor with practical industry insights.</p>
+                            <p>Over 5 days, participants will engage in dynamic discussions, case studies, and hands-on workshops led by world-class trainers. The program focuses on 21st-century leadership challenges, digital transformation, and organizational resilience.</p>
+                            <div class="row mt-4 g-4">
+                                <div class="col-md-6">
+                                    <div class="feature-item">
+                                        <i class="fas fa-check-circle text-brand me-2"></i>
+                                        <span>Industry-led curriculum</span>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="feature-item">
+                                        <i class="fas fa-check-circle text-brand me-2"></i>
+                                        <span>Networking dinner included</span>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="feature-item">
+                                        <i class="fas fa-check-circle text-brand me-2"></i>
+                                        <span>International accreditation</span>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="feature-item">
+                                        <i class="fas fa-check-circle text-brand me-2"></i>
+                                        <span>1-on-1 coaching session</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Modules -->
+                        <div class="tab-pane fade" id="modules" role="tabpanel">
+                            <h3 class="mb-4">Learning Modules</h3>
+                            <div class="accordion custom-accordion" id="moduleAccordion">
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#mod1">
+                                            Module 1: Foundations of Strategic Leadership
+                                        </button>
+                                    </h2>
+                                    <div id="mod1" class="accordion-collapse collapse show" data-bs-parent="#moduleAccordion">
+                                        <div class="accordion-body">
+                                            <ul>
+                                                <li>The Evolution of Leadership Theory</li>
+                                                <li>Emotional Intelligence in the Workspace</li>
+                                                <li>Building High-Performance Teams</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#mod2">
+                                            Module 2: Strategic Decision Making
+                                        </button>
+                                    </h2>
+                                    <div id="mod2" class="accordion-collapse collapse" data-bs-parent="#moduleAccordion">
+                                        <div class="accordion-body">
+                                            <ul>
+                                                <li>Game Theory and Competitive Strategy</li>
+                                                <li>Risk Mitigation in Uncertain Markets</li>
+                                                <li>Data-Driven Decision Frameworks</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#mod3">
+                                            Module 3: Leading Digital Transformation
+                                        </button>
+                                    </h2>
+                                    <div id="mod3" class="accordion-collapse collapse" data-bs-parent="#moduleAccordion">
+                                        <div class="accordion-body">
+                                            <ul>
+                                                <li>AI and Automation Impact on Leadership</li>
+                                                <li>Creating an Innovation-First Culture</li>
+                                                <li>Digital Strategy Execution</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                         <!-- Program Flow -->
+                         <div class="tab-pane fade" id="flow" role="tabpanel">
+                            <h3 class="mb-4">Program Flow</h3>
+                            <div class="timeline">
+                                <div class="timeline-item">
+                                    <div class="timeline-dot"></div>
+                                    <div class="timeline-content">
+                                        <h5>Day 1: Arrival & Vision</h5>
+                                        <p>Check-in, orientation, and opening keynote followed by an evening networking reception.</p>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-dot"></div>
+                                    <div class="timeline-content">
+                                        <h5>Day 2-4: Core Development</h5>
+                                        <p>Intensive workshops from 9:00 AM to 5:00 PM with breakout sessions and case studies.</p>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-dot"></div>
+                                    <div class="timeline-content">
+                                        <h5>Day 5: Synthesis & Certification</h5>
+                                        <p>Capstone project presentation, final evaluation, and the graduation ceremony.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- FAQ -->
+                        <div class="tab-pane fade" id="faq" role="tabpanel">
+                            <h3 class="mb-4">Frequently Asked Questions</h3>
+                            <div class="accordion custom-accordion" id="faqAccordion">
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q1">
+                                            Is accommodation included in the fee?
+                                        </button>
+                                    </h2>
+                                    <div id="q1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                        <div class="accordion-body">
+                                            The program fee includes course materials, lunch, and refreshments. Accommodation is not included but we have discounted rates at the venue hotel.
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q2">
+                                            What is the cancellation policy?
+                                        </button>
+                                    </h2>
+                                    <div id="q2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                        <div class="accordion-body">
+                                            Full refund if cancelled 30 days prior. 50% refund between 15-30 days. No refund within 15 days of start date.
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Post Completion -->
+                        <div class="tab-pane fade" id="post" role="tabpanel">
+                            <h3 class="mb-4">Post Completion</h3>
+                            <div class="row g-4">
+                                <div class="col-sm-6">
+                                    <div class="post-card">
+                                        <i class="fas fa-certificate fs-2 text-brand mb-3"></i>
+                                        <h5>Digital Badge</h5>
+                                        <p>Global recognition via Credly verifiable badge.</p>
+                                    </div>
+                                </div>
+                                <div class="col-sm-6">
+                                    <div class="post-card">
+                                        <i class="fas fa-user-friends fs-2 text-brand mb-3"></i>
+                                        <h5>Alumni Network</h5>
+                                        <p>Lifetime access to the World Academy elite alumni group.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Trainer Section -->
+                <section class="trainers-section mb-5">
+                    <h2 class="section-title mb-4">Meet Your <span class="text-brand">Trainers</span></h2>
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <div class="trainer-card">
+                                <div class="trainer-img-wrapper">
+                                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80&w=400" alt="Trainer" class="trainer-img">
+                                </div>
+                                <div class="trainer-info">
+                                    <h4>Dr. Marcus Sterling</h4>
+                                    <span class="text-brand fw-medium">Strategic Advisor, ex-McKinsey</span>
+                                    <p class="mt-2 text-muted">20+ years expertise in corporate transformation and organizational psychology.</p>
+                                    <div class="social-links mt-3">
+                                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                                        <a href="#"><i class="fab fa-twitter"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="trainer-card">
+                                <div class="trainer-img-wrapper">
+                                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=400" alt="Trainer" class="trainer-img">
+                                </div>
+                                <div class="trainer-info">
+                                    <h4>Prof. Sarah Jenkins</h4>
+                                    <span class="text-brand fw-medium">Digital Innovation Expert</span>
+                                    <p class="mt-2 text-muted">Leading professor at MIT Sloan focused on digital disruption and AI leadership.</p>
+                                    <div class="social-links mt-3">
+                                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                                        <a href="#"><i class="fab fa-globe"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Accreditation & Recognition -->
+                <section class="accreditation-section mb-5">
+                    <h2 class="section-title mb-4">Accreditation & <span class="text-brand">Recognition</span></h2>
+                    <div class="accreditation-grid">
+                        <div class="accreditation-item glass-card text-center p-4">
+                            <img src="https://images.unsplash.com/photo-1599305090598-fe179759c277?auto=format&fit=crop&q=80&w=100" alt="Logo" class="brand-logo mb-3">
+                            <h6>CPD UK Approved</h6>
+                            <p class="small text-muted mb-0">Professional development credits.</p>
+                        </div>
+                        <div class="accreditation-item glass-card text-center p-4">
+                            <img src="https://images.unsplash.com/photo-1599305090598-fe179759c277?auto=format&fit=crop&q=80&w=100" alt="Logo" class="brand-logo mb-3">
+                            <h6>Harvard Case Method</h6>
+                            <p class="small text-muted mb-0">Certified teaching methodology.</p>
+                        </div>
+                        <div class="accreditation-item glass-card text-center p-4">
+                            <img src="https://images.unsplash.com/photo-1599305090598-fe179759c277?auto=format&fit=crop&q=80&w=100" alt="Logo" class="brand-logo mb-3">
+                            <h6>ISO 9001:2015</h6>
+                            <p class="small text-muted mb-0">Quality Management System.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Collaboration & Affiliation -->
+                <section class="collaboration-section mb-5">
+                    <h2 class="section-title mb-4">Collaboration & <span class="text-brand">Affiliation</span></h2>
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <div class="collaboration-card glass-card">
+                                <div class="collab-logo-wrapper">
+                                    <img src="https://images.unsplash.com/photo-1523050853063-89a1f4cc14f3?auto=format&fit=crop&q=80&w=100" alt="HBS" class="collab-logo">
+                                </div>
+                                <div class="collab-info">
+                                    <span class="collab-badge mb-1 d-inline-block">Academic Partner</span>
+                                    <h6>Harvard Business School</h6>
+                                    <p class="small text-muted mb-0">Case Study & Simulation Resources.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="collaboration-card glass-card">
+                                <div class="collab-logo-wrapper">
+                                    <img src="https://images.unsplash.com/photo-1541339907198-e08756ebafe3?auto=format&fit=crop&q=80&w=100" alt="CMI" class="collab-logo">
+                                </div>
+                                <div class="collab-info">
+                                    <span class="collab-badge mb-1 d-inline-block">Professional Body</span>
+                                    <h6>Chartered Management Institute</h6>
+                                    <p class="small text-muted mb-0">Dual certification & membership.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="collaboration-card glass-card">
+                                <div class="collab-logo-wrapper">
+                                    <img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&q=80&w=100" alt="Logo" class="collab-logo">
+                                </div>
+                                <div class="collab-info">
+                                    <span class="collab-badge mb-1 d-inline-block">Research Wing</span>
+                                    <h6>Global Innovation Hub</h6>
+                                    <p class="small text-muted mb-0">Applied research & industry 4.0.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="collaboration-card glass-card">
+                                <div class="collab-logo-wrapper">
+                                    <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=100" alt="Logo" class="collab-logo">
+                                </div>
+                                <div class="collab-info">
+                                    <span class="collab-badge mb-1 d-inline-block">Corporate Link</span>
+                                    <h6>Fortune 500 Network</h6>
+                                    <p class="small text-muted mb-0">CxO level networking & placement.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+
+            </div>
+
+            <!-- Right Sidebar -->
+            <div class="col-lg-4">
+                <aside class="sticky-sidebar">
+                    <!-- Pricing Card -->
+                    <div class="pricing-card glass-card overflow-hidden mb-4">
+                        <div class="pricing-header bg-brand text-white p-4 text-center">
+                            <span class="text-uppercase small fw-bold">Limited Early Bird</span>
+                            <h2 class="display-5 fw-bold mb-0">$2,450</h2>
+                            <small class="opacity-75">All-inclusive Program Fee</small>
+                        </div>
+                        <div class="p-4">
+                            <ul class="fee-list mb-4">
+                                <li class="d-flex justify-content-between mb-2">
+                                    <span class="text-muted">Regular Fee</span>
+                                    <span class="text-decoration-line-through">$3,200</span>
+                                </li>
+                                <li class="d-flex justify-content-between mb-2 fw-bold text-success">
+                                    <span>Early Bird (Ends April 1st)</span>
+                                    <span>$2,450</span>
+                                </li>
+                                <li class="d-flex justify-content-between mb-2 text-brand">
+                                    <span>Special Group Fee (3+)</span>
+                                    <span>$2,100</span>
+                                </li>
+                            </ul>
+                            
+                            <button class="btn btn-brand w-100 py-3 fw-bold text-uppercase mb-3">Register Now</button>
+                            <p class="text-center small text-muted"><i class="fas fa-shield-alt me-2"></i>Secure Payment via Stripe/PayPal</p>
+                        </div>
+                    </div>
+
+                    <!-- Location & Venue Card -->
+                    <div class="location-card glass-card p-4 mb-4">
+                        <h5 class="mb-3 border-bottom pb-2">Venue Details</h5>
+                        <div class="d-flex gap-3 mb-3">
+                            <i class="fas fa-hotel text-brand mt-1"></i>
+                            <div>
+                                <h6 class="mb-1">The Ritz-Carlton, London</h6>
+                                <p class="small text-muted mb-0">150 Piccadilly, St. James's, London W1J 9BR, United Kingdom</p>
+                            </div>
+                        </div>
+                        <div class="ratio ratio-16x9 rounded overflow-hidden">
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2483.24524220551!2d-0.1437!3d51.5069!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4876052964e5c89d%3A0x2a98f583e7a0!2sThe%20Ritz%20London!5e0!3m2!1sen!2suk!4v1620000000000!5m2!1sen!2suk" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                        </div>
+                    </div>
+
+                    <!-- Contact Card -->
+                    <div class="contact-card glass-card p-4">
+                        <h5 class="mb-3 border-bottom pb-2">Contact Us</h5>
+                        <div class="mb-3">
+                            <label class="small text-muted d-block mb-1">Direct Hotline</label>
+                            <a href="tel:+442071234567" class="h6 text-decoration-none">+44 207 123 4567</a>
+                        </div>
+                        <div class="mb-3">
+                            <label class="small text-muted d-block mb-1">Email Support</label>
+                            <a href="mailto:programs@worldacademy.uk" class="h6 text-decoration-none">programs@worldacademy.uk</a>
+                        </div>
+                        <div class="social-links d-flex gap-3 mt-4">
+                            <a href="#" class="btn btn-outline-secondary btn-sm rounded-circle"><i class="fab fa-whatsapp"></i></a>
+                            <a href="#" class="btn btn-outline-secondary btn-sm rounded-circle"><i class="fab fa-telegram-plane"></i></a>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+
+        <!-- Related Programs -->
+        <section class="related-programs py-5">
+            <h2 class="section-title mb-4">Other Programs in <span class="text-brand">London</span></h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="program-card glass-card overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&q=80&w=600" alt="Program" class="program-card-img">
+                        <div class="p-4">
+                            <span class="badge bg-light text-dark mb-2">June 10, 2026</span>
+                            <h5>Advanced Project Management</h5>
+                            <p class="small text-muted">Master the art of delivery with agile and hybrid methodologies.</p>
+                            <a href="#" class="text-brand fw-bold text-decoration-none small">View Details <i class="fas fa-arrow-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="program-card glass-card overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&q=80&w=600" alt="Program" class="program-card-img">
+                        <div class="p-4">
+                            <span class="badge bg-light text-dark mb-2">July 22, 2026</span>
+                            <h5>HR Excellence Workshop</h5>
+                            <p class="small text-muted">Redefining human capital in the age of hybrid work.</p>
+                            <a href="#" class="text-brand fw-bold text-decoration-none small">View Details <i class="fas fa-arrow-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="program-card glass-card overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=600" alt="Program" class="program-card-img">
+                        <div class="p-4">
+                            <span class="badge bg-light text-dark mb-2">Aug 05, 2026</span>
+                            <h5>Financial Risk Management</h5>
+                            <p class="small text-muted">Advanced strategies for navigating global financial volatility.</p>
+                            <a href="#" class="text-brand fw-bold text-decoration-none small">View Details <i class="fas fa-arrow-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Space (User mentioned no need to design, but a bottom buffer is good) -->
+    <footer class="py-5 bg-dark text-white-50 text-center">
+        <div class="container">
+            <p>&copy; 2026 World Academy. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="main.js"></script>
+</body>
+</html>

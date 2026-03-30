@@ -1,0 +1,273 @@
+:root {
+    --brand-color: #716027;
+    --brand-hover: #5d4f20;
+    --secondary-color: #265367;
+    --dark-bg: #0f172a;
+    --card-bg: rgba(255, 255, 255, 0.85);
+    --text-main: #1e293b;
+    --text-muted: #64748b;
+    --glass-border: rgba(255, 255, 255, 0.3);
+    --glass-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.1);
+}
+
+body {
+    font-family: 'Outfit', sans-serif;
+    color: var(--text-main);
+    background-color: #f8fafc;
+    line-height: 1.6;
+}
+
+/* Utilities */
+.text-brand { color: var(--brand-color) !important; }
+.bg-brand { background-color: var(--brand-color) !important; color: white; }
+.btn-brand {
+    background-color: var(--brand-color);
+    color: white;
+    border: none;
+    transition: all 0.3s ease;
+}
+.btn-brand:hover {
+    background-color: var(--brand-hover);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(113, 96, 39, 0.3);
+}
+
+.glass-card {
+    background: var(--card-bg);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--glass-shadow);
+    border-radius: 16px;
+    transition: transform 0.3s ease;
+}
+
+/* Hero Section */
+.hero-section {
+    position: relative;
+    padding: 120px 0 80px;
+    background-image: url('https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&q=80&w=2000');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    overflow: hidden;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, rgba(15, 23, 42, 0.9) 0%, rgba(15, 23, 42, 0.4) 100%);
+}
+
+.breadcrumb-item a { color: rgba(255,255,255,0.7); text-decoration: none; }
+.breadcrumb-item.active { color: var(--brand-color); }
+
+.bg-glass {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(4px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: white;
+}
+
+.meta-item {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 15px 25px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Tabs */
+.custom-tabs .nav-link {
+    color: var(--text-muted);
+    font-weight: 600;
+    padding: 12px 24px;
+    border-radius: 12px;
+    margin-right: 10px;
+    transition: all 0.3s ease;
+}
+.custom-tabs .nav-link.active {
+    background-color: var(--brand-color) !important;
+    color: white !important;
+}
+
+/* Accordion */
+.custom-accordion .accordion-item {
+    border: none;
+    margin-bottom: 15px;
+    background: transparent;
+}
+.custom-accordion .accordion-button {
+    background: #f1f5f9;
+    border-radius: 12px !important;
+    font-weight: 600;
+    color: var(--secondary-color);
+}
+.custom-accordion .accordion-button:not(.collapsed) {
+    background: var(--brand-color);
+    color: white;
+    box-shadow: none;
+}
+.custom-accordion .accordion-button:after {
+    filter: grayscale(1);
+}
+
+/* Timeline */
+.timeline {
+    position: relative;
+    padding-left: 30px;
+}
+.timeline:before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 5px;
+    bottom: 5px;
+    width: 2px;
+    background: #e2e8f0;
+}
+.timeline-item {
+    position: relative;
+    padding-bottom: 30px;
+}
+.timeline-dot {
+    position: absolute;
+    left: -35px;
+    top: 5px;
+    width: 12px;
+    height: 12px;
+    background: var(--brand-color);
+    border-radius: 50%;
+    border: 3px solid white;
+    box-shadow: 0 0 0 3px rgba(113, 96, 39, 0.2);
+}
+
+/* Trainer Cards */
+.trainer-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    background: white;
+    border-radius: 16px;
+    border: 1px solid #e2e8f0;
+}
+.trainer-img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.social-links a {
+    color: var(--text-muted);
+    margin-right: 15px;
+    transition: color 0.3s;
+}
+.social-links a:hover { color: var(--brand-color); }
+
+/* Sidebar */
+.sticky-sidebar {
+    position: sticky;
+    top: 30px;
+}
+
+.pricing-header {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Program Cards */
+.program-card-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+@media (max-width: 991px) {
+    .sticky-sidebar { position: static; }
+    .hero-section { padding: 80px 0 60px; }
+    .display-4 { font-size: 2.5rem; }
+}
+
+.accreditation-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+}
+.brand-logo {
+    height: 50px;
+    filter: grayscale(1);
+    opacity: 0.7;
+    transition: all 0.3s;
+}
+.accreditation-item:hover .brand-logo {
+    filter: grayscale(0);
+    opacity: 1;
+}
+
+/* Collaboration & Affiliation */
+.collaboration-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 24px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    cursor: pointer;
+    background: var(--card-bg);
+}
+
+.collaboration-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 24px rgba(31, 38, 135, 0.15);
+    background: white;
+}
+
+.collab-logo-wrapper {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f1f5f9;
+    border-radius: 12px;
+    padding: 8px;
+    transition: all 0.3s ease;
+}
+
+.collaboration-card:hover .collab-logo-wrapper {
+    background: white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.collab-logo {
+    max-width: 100%;
+    max-height: 100%;
+    filter: grayscale(1);
+    opacity: 0.6;
+    transition: all 0.3s ease;
+}
+
+.collaboration-card:hover .collab-logo {
+    filter: grayscale(0);
+    opacity: 1;
+}
+
+.collab-info h6 {
+    color: var(--secondary-color);
+    font-weight: 700;
+    margin-bottom: 2px;
+}
+
+.collab-badge {
+    font-size: 0.7rem;
+    padding: 2px 8px;
+    background: rgba(113, 96, 39, 0.1);
+    color: var(--brand-color);
+    border-radius: 4px;
+    text-transform: uppercase;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+}
+
